@@ -1,0 +1,11 @@
+﻿# KiCad backups & autosave
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.lck
+
+# Cache & generated files
+fp-info-cache
+*.net

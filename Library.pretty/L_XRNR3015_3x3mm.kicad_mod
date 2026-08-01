@@ -1,0 +1,30 @@
+(footprint "L_XRNR3015_3x3mm"
+  (version 20221018)
+  (generator "manual")
+  (layer "F.Cu")
+  (descr "XR XRNR3015-6.8uH/M shielded power inductor, 3.0x3.0mm body, ~1.5mm height, 2 pads. JLCPCB C5289320. Land pattern per typical 3x3mm shielded inductor recommended pattern - VERIFY pad dimensions and spacing against the XRNR3015 datasheet drawing (downloadable from the JLCPCB part page) before fabrication.")
+  (tags "inductor power shielded 3x3 XRNR3015 6.8uH C5289320")
+  (attr smd)
+  (fp_text reference "L**" (at 0 -2.3) (layer "F.SilkS")
+    (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (fp_text value "L_XRNR3015_3x3mm" (at 0 2.3) (layer "F.Fab")
+    (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (fp_text user "${REFERENCE}" (at 0 0) (layer "F.Fab")
+    (effects (font (size 0.6 0.6) (thickness 0.1))))
+
+  (fp_line (start -1.55 -1.55) (end 1.55 -1.55) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+  (fp_line (start -1.55 1.55) (end 1.55 1.55) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+
+  (fp_line (start -1.7 -1.7) (end 1.7 -1.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+  (fp_line (start 1.7 -1.7) (end 1.7 1.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+  (fp_line (start 1.7 1.7) (end -1.7 1.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+  (fp_line (start -1.7 1.7) (end -1.7 -1.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+
+  (fp_line (start -1.5 -1.5) (end 1.5 -1.5) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_line (start 1.5 -1.5) (end 1.5 1.5) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_line (start 1.5 1.5) (end -1.5 1.5) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_line (start -1.5 1.5) (end -1.5 -1.5) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+
+  (pad "1" smd roundrect (at -1.15 0) (size 1.2 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
+  (pad "2" smd roundrect (at 1.15 0) (size 1.2 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
+)
