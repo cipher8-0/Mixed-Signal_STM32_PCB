@@ -24,7 +24,7 @@ Designed in KiCad, fabricated and assembled via JLCPCB (LCSC parts).
 | Analog in | ADC |
 | Debug | SWD interface |
 | Protection | ESD clamps (PESD3V3L1BA, USBLC6-2SC6), common-mode choke |
-| Layers | 4-layer (signal / GND plane / power / signal) |
+| Layers | 4-layer (signal / GND plane / GND plane / signal) |
 
 ## Repository Layout
 
